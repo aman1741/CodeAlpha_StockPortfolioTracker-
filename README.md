@@ -22,3 +22,6 @@ A simple Python-based Stock Portfolio Tracker created as **Task 2** for the **Co
 2. Run the script in your terminal:
    ```bash
    python stock_portfolio_tracker.py
+
+   📊 Sample Portfolio Breakdown
+Example investment distribution (5 × AAPL + 2 × TSLA = $1,400):
