@@ -23,5 +23,23 @@ A simple Python-based Stock Portfolio Tracker created as **Task 2** for the **Co
    ```bash
    python stock_portfolio_tracker.py
 
-   📊 Sample Portfolio Breakdown
-Example investment distribution (5 × AAPL + 2 × TSLA = $1,400):
+ ✨ Features
+Predefined Stock Dictionary: Displays available stock tickers and fixed prices clearly.
+
+Input Validation: Handles invalid ticker symbols, negative numbers, and non-numeric inputs gracefully.
+
+Automatic Aggregation: Combines quantities if the same stock is entered multiple times.
+
+Formatted Summary Table: Shows individual holdings and total portfolio value.
+
+Export Support: Optionally saves results to portfolio_summary.txt or portfolio_summary.csv.
+
+🛠️ Key Concepts Used
+Python Dictionaries & Loops
+
+User Input / Output (input(), formatted print())
+
+Basic Arithmetic & Exception Handling (try-except)
+
+File Handling (csv module & .txt writing)
+
